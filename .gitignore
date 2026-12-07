@@ -1,0 +1,32 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Confidential assessment inputs and derived outputs
+data/
+profiles/
+outputs/
+inspection_outputs/
+*.zip
+screenshots/*.png
+
+# Credentials, local configuration and keys
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

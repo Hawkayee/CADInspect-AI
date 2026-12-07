@@ -111,4 +111,3 @@ Uploads and results are session-scoped, but explicitly saving a profile writes i
 - Browser-only canvas interaction, Linux deployment and a live Community Cloud instance have not been verified.
 
 **Author:** Ranjith Kathirvel
-
